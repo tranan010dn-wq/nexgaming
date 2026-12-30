@@ -13,8 +13,31 @@ html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#030a1b;color:white}
 a{text-decoration:none;color:inherit}
 header{height:75px;background:#071329;border-bottom:1px solid #087bff;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;z-index:10}
-.logo{font-size:29px;font-weight:900;font-style:italic;color:#fff}
-.logo span{color:#08aaff}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  font-size:29px;
+  font-weight:900;
+  font-style:italic;
+  color:#fff;
+  white-space:nowrap;
+}
+
+.logo-mark{
+  width:48px;
+  height:42px;
+  flex-shrink:0;
+  filter:drop-shadow(0 0 8px #008cff);
+}
+
+.logo span{
+  color:#fff;
+}
+
+.logo span span{
+  color:#08aaff;
+}
 nav{display:flex;gap:30px}
 nav a{font-weight:bold;font-size:14px}
 nav a:hover{color:#08baff}
@@ -64,7 +87,13 @@ nav a{font-size:12px}
 <body>
 
 <header>
-<a href="#" class="logo">NEX<span>GAMING</span></a>
+<a href="#" class="logo">
+  <svg class="logo-mark" viewBox="0 0 64 50" aria-label="NEXGAMING">
+    <path d="M4 43 L25 5 L39 26 L51 5 L61 5 L39 43 L25 23 L14 43 Z" fill="#08aaff"/>
+    <path d="M27 43 L49 15 L59 15 L40 43 Z" fill="#ffffff"/>
+  </svg>
+  <span>NEX<span>GAMING</span></span>
+</a>
 <nav>
 <a href="#">⌂ Trang chủ</a>
 <a href="#games">🎮 Danh mục game</a>
