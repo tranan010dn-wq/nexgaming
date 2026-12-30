@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thiết kế Gaming | NEXGAMING</title>
+<meta name="description" content="Dịch vụ thiết kế avatar, banner và thumbnail gaming tại NEXGAMING.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#030a1b;color:white}
+a{text-decoration:none;color:inherit}
+header{
+height:75px;background:#071329;border-bottom:1px solid #087bff;
+display:flex;align-items:center;justify-content:space-between;
+padding:0 7%;position:sticky;top:0;z-index:10
+}
+.logo{font-size:27px;font-weight:900;font-style:italic}
+.logo span{color:#08aaff}
+nav{display:flex;gap:25px}
+nav a{font-size:14px;font-weight:bold}
+nav a:hover{color:#08baff}
+.btn{
+display:inline-block;padding:13px 24px;border-radius:30px;
+background:linear-gradient(90deg,#008cff,#00c8ff);
+font-weight:bold;box-shadow:0 0 18px #008cff55
+}
+.hero{
+padding:75px 8%;text-align:center;
+background:linear-gradient(135deg,#071831,#003b83);
+border-bottom:2px solid #008cff
+}
+.hero .tag{color:#00caff;font-weight:bold}
+.hero h1{font-size:42px;color:#08aaff;margin:15px 0}
+.hero p{color:#d0dced;line-height:1.7;max-width:650px;margin:0 auto 25px}
+section{padding:55px 7%}
+.section-title{text-align:center;font-size:28px;margin-bottom:12px}
+.sub{text-align:center;color:#b8cbe4;margin-bottom:30px}
+.products{
+display:grid;grid-template-columns:repeat(3,1fr);gap:22px
+}
+.product{
+background:#071831;border:1px solid #087bff;
+border-radius:16px;overflow:hidden;transition:.25s
+}
+.product:hover{transform:translateY(-6px);box-shadow:0 0 22px #008cff55}
+.product img{width:100%;height:200px;object-fit:cover;display:block}
+.info{padding:20px}
+.info h3{font-size:20px;margin-bottom:10px}
+.info p{font-size:14px;color:#c2d3e9;line-height:1.6;margin-bottom:17px}
+.price{color:#08baff;font-weight:bold;margin-bottom:15px}
+.process{
+display:grid;grid-template-columns:repeat(3,1fr);gap:18px
+}
+.step{
+background:linear-gradient(135deg,#071b3a,#061027);
+border:1px solid #087bff;border-radius:15px;padding:25px
+}
+.step b{font-size:30px;color:#08aaff}
+.step h3{margin:12px 0}
+.step p{color:#c2d3e9;font-size:14px;line-height:1.6}
+.cta{
+margin:0 7% 50px;padding:40px 25px;text-align:center;
+background:linear-gradient(90deg,#061b42,#003b83);
+border:1px solid #00aaff;border-radius:16px
+}
+.cta h2{color:#08baff;font-size:27px;margin-bottom:12px}
+.cta p{color:#d0dced;margin-bottom:22px}
+footer{text-align:center;padding:25px;color:#9fb4d0;border-top:1px solid #087bff}
+@media(max-width:800px){
+header{height:auto;min-height:65px;flex-wrap:wrap;gap:15px;padding:15px 5%}
+nav{gap:15px;flex-wrap:wrap}
+.products,.process{grid-template-columns:1fr 1fr}
+.hero h1{font-size:32px}
+}
+@media(max-width:500px){
+.products,.process{grid-template-columns:1fr}
+.hero{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a href="index.html" class="logo">NEX<span>GAMING</span></a>
+<nav>
+<a href="index.html">Trang chủ</a>
+<a href="#products">Mẫu thiết kế</a>
+<a href="#process">Quy trình</a>
+</nav>
+<a href="#contact" class="btn">Đặt thiết kế</a>
+</header>
+
+<div class="hero">
+<p class="tag">NEXGAMING CREATIVE STUDIO</p>
+<h1>THIẾT KẾ GAMING</h1>
+<p>
+Tạo dấu ấn riêng trong thế giới game với những thiết kế
+avatar, banner và thumbnail mang phong cách cá nhân.
+</p>
+<a href="#products" class="btn">KHÁM PHÁ DỊCH VỤ →</a>
+</div>
+
+<section id="products">
+<h2 class="section-title">DỊCH VỤ THIẾT KẾ</h2>
+<p class="sub">Những lựa chọn sáng tạo dành cho game thủ.</p>
+
+<div class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=900" alt="Thiết kế avatar gaming">
+<div class="info">
+<h3>Avatar Gaming</h3>
+<p>Ảnh đại diện cá nhân theo phong cách gaming, esports và màu sắc yêu thích.</p>
+<div class="price">Liên hệ báo giá</div>
+<a href="#contact" class="btn">Đặt thiết kế</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900" alt="Thiết kế banner gaming">
+<div class="info">
+<h3>Banner Gaming</h3>
+<p>Banner cho trang cá nhân, kênh gaming và cộng đồng game thủ.</p>
+<div class="price">Liên hệ báo giá</div>
+<a href="#contact" class="btn">Đặt thiết kế</a>
+</div>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=900" alt="Thiết kế thumbnail gaming">
+<div class="info">
+<h3>Thumbnail Gaming</h3>
+<p>Hình thu nhỏ video nổi bật, giúp nội dung gaming có phong cách riêng.</p>
+<div class="price">Liên hệ báo giá</div>
+<a href="#contact" class="btn">Đặt thiết kế</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="process">
+<h2 class="section-title">QUY TRÌNH ĐẶT THIẾT KẾ</h2>
+<p class="sub">Ba bước đơn giản để bắt đầu.</p>
+
+<div class="process">
+<div class="step">
+<b>01</b>
+<h3>Gửi yêu cầu</h3>
+<p>Chọn loại thiết kế, phong cách, màu sắc và nội dung mong muốn.</p>
+</div>
+<div class="step">
+<b>02</b>
+<h3>Xác nhận</h3>
+<p>Trao đổi chi tiết, thống nhất chi phí và thời gian thực hiện.</p>
+</div>
+<div class="step">
+<b>03</b>
+<h3>Nhận sản phẩm</h3>
+<p>Kiểm tra thiết kế và nhận file hoàn thiện theo thỏa thuận.</p>
+</div>
+</div>
+</section>
+
+<div class="cta" id="contact">
+<h2>BẠN ĐÃ SẴN SÀNG TẠO PHONG CÁCH RIÊNG?</h2>
+<p>Liên hệ NEXGAMING để trao đổi về mẫu thiết kế bạn mong muốn.</p>
+<a href="index.html" class="btn">QUAY LẠI TRANG CHỦ</a>
+</div>
+
+<footer>
+<h2 style="color:#08baff;font-style:italic">NEXGAMING</h2>
+<p>Thế giới game của bạn.</p>
+<p style="margin-top:12px">© 2026 NEXGAMING. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
