@@ -4,96 +4,196 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Free Fire: Hướng dẫn, mẹo chơi và tin tức | NEXGAMING</title>
-
-<meta name="description" content="Khám phá Free Fire cùng NEXGAMING: hướng dẫn cho người mới, mẹo chiến thuật, tối ưu trải nghiệm và tài nguyên gaming hữu ích.">
-
+<title>Free Fire | NEXGAMING</title>
+<meta name="description" content="NEXGAMING - Khám phá thế giới Free Fire, tài nguyên gaming và nội dung dành cho game thủ Việt Nam.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tranan010dn-wq.github.io/nexgaming/freefire.html">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Free Fire | NEXGAMING">
-<meta property="og:description" content="Khám phá hướng dẫn, mẹo chơi và nội dung Free Fire dành cho game thủ Việt Nam.">
-<meta property="og:url" content="https://tranan010dn-wq.github.io/nexgaming/freefire.html">
 <meta name="theme-color" content="#030a1b">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#030a1b;color:#fff}
+body{font-family:Arial,sans-serif;background:#030a1b;color:white}
 a{text-decoration:none;color:inherit}
+
 header{
-background:#071329;border-bottom:1px solid #087bff;
-padding:17px 6%;display:flex;justify-content:space-between;
-align-items:center;gap:15px;flex-wrap:wrap
+background:#071329;
+border-bottom:1px solid #087bff;
+padding:16px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
 }
-.logo{font-size:27px;font-weight:900;font-style:italic;color:#08aaff}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{font-size:13px;font-weight:bold}
+
+.logo{
+font-size:27px;
+font-weight:900;
+font-style:italic;
+color:#08aaff;
+}
+
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:14px;font-weight:bold}
 nav a:hover{color:#08aaff}
-.btn{
-display:inline-block;background:linear-gradient(90deg,#087bff,#00c8ff);
-padding:12px 22px;border-radius:25px;font-weight:bold;
-transition:.2s
-}
-.btn:hover{transform:translateY(-3px);box-shadow:0 5px 20px #087bff66}
+
 .hero{
-padding:75px 8%;min-height:380px;display:flex;align-items:center;
-background:linear-gradient(90deg,#02091df5,#02091d80),
-url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600') center/cover
+padding:65px 7%;
+min-height:300px;
+display:flex;
+align-items:center;
+background:
+linear-gradient(90deg,#02091df5,#02091d75),
+url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600') center/cover;
 }
-.hero small{color:#00caff;letter-spacing:3px;font-weight:bold}
+
+.hero small{
+color:#00caff;
+letter-spacing:3px;
+font-weight:bold;
+}
+
 .hero h1{
-font-size:55px;color:#08aaff;font-style:italic;margin:15px 0;
-text-shadow:0 0 20px #087bff
+font-size:48px;
+color:#08aaff;
+font-style:italic;
+margin:15px 0;
 }
-.hero p{max-width:550px;color:#d0dff2;line-height:1.7;margin-bottom:22px}
-section{padding:45px 6%}
-h2{font-size:24px;margin-bottom:12px}
-.sub{color:#a9bfdc;font-size:14px;line-height:1.7;margin-bottom:25px}
-.games{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{
-background:#071831;border:1px solid #087bff;border-radius:14px;
-padding:23px;transition:.25s
+
+.hero p{
+color:#d0dff2;
+line-height:1.7;
+max-width:500px;
+font-size:15px;
 }
-.card:hover{transform:translateY(-5px);box-shadow:0 0 20px #087bff55}
-.icon{font-size:35px;margin-bottom:15px}
-.card h3{margin-bottom:10px;color:#08baff}
-.card p{font-size:14px;color:#b9cce4;line-height:1.7}
-.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.guide{
-background:#071831;border-left:3px solid #08aaff;
-padding:22px;border-radius:10px
+
+.btn{
+display:inline-block;
+background:linear-gradient(90deg,#087bff,#00c8ff);
+padding:12px 22px;
+border-radius:7px;
+font-weight:bold;
+margin-top:20px;
 }
-.guide h3{color:#08baff;margin-bottom:12px}
-.guide p{font-size:14px;color:#c4d5e9;line-height:1.8}
-.guide ul{padding-left:20px;color:#c4d5e9;font-size:14px;line-height:2}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:35px 6%;
+}
+
+.heading{
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:10px;
+margin-bottom:22px;
+}
+
+.heading h2{font-size:22px}
+.heading span{color:#08aaff;font-size:13px}
+
+.products{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+}
+
+.product{
+background:#091a35;
+border:1px solid #123c70;
+border-radius:10px;
+overflow:hidden;
+transition:.25s;
+}
+
+.product:hover{
+transform:translateY(-4px);
+border-color:#08aaff;
+box-shadow:0 5px 20px #087bff33;
+}
+
+.product-image{
+height:155px;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#0b2851,#061226);
+font-size:55px;
+}
+
+.product-info{padding:18px}
+.product-info h3{
+font-size:17px;
+color:#08baff;
+margin-bottom:9px;
+}
+
+.product-info p{
+font-size:13px;
+color:#afc3df;
+line-height:1.6;
+}
+
+.status{
+display:inline-block;
+margin-top:13px;
+padding:7px 12px;
+background:#102c4d;
+color:#63caff;
+border-radius:5px;
+font-size:12px;
+font-weight:bold;
+}
+
 .notice{
-margin-top:25px;padding:22px;border:1px solid #087bff;
-background:#071831;border-radius:12px;color:#c7d9ee;line-height:1.8
+margin-top:25px;
+padding:20px;
+border:1px solid #087bff;
+border-radius:10px;
+background:#071831;
+color:#b9cce4;
+line-height:1.7;
+font-size:14px;
 }
-.faq-item{
-background:#071831;padding:18px 20px;margin-bottom:12px;
-border-radius:10px;border:1px solid #12345d
-}
-.faq-item h3{font-size:15px;color:#08baff;margin-bottom:8px}
-.faq-item p{font-size:14px;color:#c4d5e9;line-height:1.7}
+
 .contact{
-background:#071b3b;border-top:2px solid #087bff;
-padding:30px 6%;display:flex;justify-content:space-between;
-align-items:center;gap:20px;flex-wrap:wrap
+background:#071b3b;
+border-top:2px solid #087bff;
+padding:28px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
 }
-.contact p{color:#b9cce4;margin-top:8px;font-size:14px}
-footer{text-align:center;padding:25px;color:#9fb4d0;font-size:13px;line-height:2}
-footer strong{font-size:24px;color:#08aaff}
-footer a{color:#08aaff}
+
+.contact p{
+color:#b9cce4;
+font-size:14px;
+margin-top:8px;
+}
+
+footer{
+text-align:center;
+padding:25px;
+color:#9fb4d0;
+font-size:13px;
+line-height:2;
+}
+
+footer strong{
+font-size:24px;
+color:#08aaff;
+}
+
 @media(max-width:750px){
-.games,.guide-grid{grid-template-columns:1fr}
-.hero h1{font-size:40px}
+.products{grid-template-columns:1fr}
+.hero h1{font-size:38px}
 .hero{padding:50px 6%}
 header{justify-content:center}
-nav{justify-content:center;gap:13px}
+nav{justify-content:center;gap:15px}
 }
 </style>
 </head>
@@ -102,12 +202,11 @@ nav{justify-content:center;gap:13px}
 
 <header>
 <a href="index.html" class="logo">NEXGAMING</a>
+
 <nav>
 <a href="index.html">⌂ Trang chủ</a>
-<a href="#danh-muc">🎮 Danh mục</a>
-<a href="#huong-dan">📚 Hướng dẫn</a>
-<a href="#san-pham">💎 Nội dung</a>
-<a href="#contact">✉ Hỗ trợ</a>
+<a href="#san-pham">Sản phẩm</a>
+<a href="#contact">Hỗ trợ</a>
 </nav>
 </header>
 
@@ -116,168 +215,67 @@ nav{justify-content:center;gap:13px}
 <small>NEXGAMING GAME CENTER</small>
 <h1>FREE FIRE</h1>
 <p>
-Khám phá thế giới Free Fire tại NEXGAMING.
-Tìm hiểu chiến thuật, cách chơi, mẹo hữu ích và
-những nội dung dành cho cộng đồng game thủ.
+Khám phá không gian Free Fire tại NEXGAMING.
+Tổng hợp tài nguyên, hình ảnh và nội dung gaming dành cho bạn.
 </p>
-<a href="#danh-muc" class="btn">KHÁM PHÁ NGAY →</a>
+<a href="#san-pham" class="btn">KHÁM PHÁ NGAY →</a>
 </div>
 </div>
 
-<section id="danh-muc">
-<h2>🎮 KHÁM PHÁ FREE FIRE</h2>
-<p class="sub">
-Tổng hợp những chủ đề nổi bật giúp bạn tìm hiểu và trải nghiệm Free Fire tốt hơn.
-</p>
+<div class="container" id="san-pham">
 
-<div class="games">
-<div class="card">
-<div class="icon">📰</div>
-<h3>Tin tức game</h3>
-<p>
-Theo dõi thông tin cập nhật, sự kiện và những thay đổi đáng chú ý trong Free Fire.
-</p>
+<div class="heading">
+<h2>🔥 DANH MỤC FREE FIRE</h2>
+<span>NEXGAMING COLLECTION</span>
 </div>
 
-<div class="card">
-<div class="icon">🎨</div>
-<h3>Hình ảnh Gaming</h3>
-<p>
-Khám phá ý tưởng hình nền, avatar và tài nguyên thiết kế dành cho game thủ.
-</p>
-</div>
+<div class="products">
 
-<div class="card">
-<div class="icon">📚</div>
-<h3>Hướng dẫn</h3>
-<p>
-Tìm hiểu cách chơi, chiến thuật cơ bản và những kinh nghiệm hữu ích.
-</p>
+<div class="product">
+<div class="product-image">🎮</div>
+<div class="product-info">
+<h3>Tài nguyên Free Fire</h3>
+<p>Tổng hợp nội dung và tài nguyên dành cho cộng đồng Free Fire.</p>
+<span class="status">ĐANG PHÁT TRIỂN</span>
 </div>
 </div>
-</section>
 
-<section id="huong-dan">
-<h2>📚 CẨM NANG FREE FIRE</h2>
-<p class="sub">
-Một số kiến thức cơ bản dành cho người mới và người muốn cải thiện kỹ năng.
-</p>
-
-<div class="guide-grid">
-
-<div class="guide">
-<h3>🎯 1. Làm quen với cách chơi</h3>
-<p>
-Nếu mới bắt đầu, hãy dành thời gian tìm hiểu bản đồ,
-các chế độ chơi và cách sử dụng những loại trang bị
-trong game. Làm quen từng bước sẽ giúp bạn tự tin hơn.
-</p>
+<div class="product">
+<div class="product-image">🖼️</div>
+<div class="product-info">
+<h3>Hình nền Gaming</h3>
+<p>Khám phá những ý tưởng hình nền mang phong cách Free Fire.</p>
+<span class="status">ĐANG PHÁT TRIỂN</span>
+</div>
 </div>
 
-<div class="guide">
-<h3>🛡️ 2. Chiến thuật sinh tồn</h3>
-<ul>
-<li>Quan sát khu vực xung quanh.</li>
-<li>Chọn vị trí di chuyển phù hợp.</li>
-<li>Phối hợp với đồng đội.</li>
-<li>Chú ý vòng bo và thời gian.</li>
-</ul>
+<div class="product">
+<div class="product-image">🎨</div>
+<div class="product-info">
+<h3>Thiết kế Gaming</h3>
+<p>Avatar, banner và các tài nguyên sáng tạo dành cho game thủ.</p>
+<span class="status">ĐANG PHÁT TRIỂN</span>
+</div>
 </div>
 
-<div class="guide">
-<h3>⚙️ 3. Tối ưu trải nghiệm</h3>
-<p>
-Điều chỉnh đồ họa phù hợp với khả năng thiết bị,
-đóng ứng dụng không cần thiết và giữ kết nối mạng ổn định
-để có trải nghiệm chơi game mượt mà hơn.
-</p>
-</div>
-
-<div class="guide">
-<h3>🤝 4. Chơi game văn minh</h3>
-<p>
-Tôn trọng đồng đội và đối thủ, không sử dụng phần mềm gian lận,
-không chia sẻ mật khẩu hay mã xác thực tài khoản cho người khác.
-</p>
-</div>
-
-</div>
-</section>
-
-<section id="san-pham">
-<h2>💎 TÀI NGUYÊN VÀ NỘI DUNG</h2>
-<p class="sub">
-NEXGAMING đang xây dựng thêm các nội dung dành riêng cho cộng đồng Free Fire.
-</p>
-
-<div class="games">
-<div class="card">
-<div class="icon">🖼️</div>
-<h3>Hình nền Free Fire</h3>
-<p>
-Ý tưởng hình nền gaming dành cho máy tính và điện thoại.
-</p>
-</div>
-
-<div class="card">
-<div class="icon">🎭</div>
-<h3>Avatar Gaming</h3>
-<p>
-Các phong cách avatar độc đáo dành cho cộng đồng game thủ.
-</p>
-</div>
-
-<div class="card">
-<div class="icon">✨</div>
-<h3>Tài nguyên thiết kế</h3>
-<p>
-Tài nguyên sáng tạo phục vụ nhu cầu thiết kế nội dung gaming.
-</p>
-</div>
 </div>
 
 <div class="notice">
-<strong>🚀 NEXGAMING ĐANG PHÁT TRIỂN</strong>
+<strong>⚡ THÔNG BÁO NEXGAMING</strong>
 <p>
-Những nội dung mới sẽ được bổ sung trong thời gian tới.
-Hãy theo dõi website để khám phá thêm nhiều tài nguyên hữu ích.
-</p>
-</div>
-</section>
-
-<section id="faq">
-<h2>❓ CÂU HỎI THƯỜNG GẶP</h2>
-
-<div class="faq-item">
-<h3>Free Fire là game gì?</h3>
-<p>
-Free Fire là trò chơi sinh tồn trực tuyến trên thiết bị di động,
-trong đó người chơi cạnh tranh để trở thành người chiến thắng.
+NEXGAMING đang hoàn thiện hệ thống nội dung.
+Các danh mục mới sẽ được cập nhật trong thời gian tới.
 </p>
 </div>
 
-<div class="faq-item">
-<h3>NEXGAMING có hướng dẫn cho người mới không?</h3>
-<p>
-Có. NEXGAMING xây dựng các nội dung tham khảo về cách chơi,
-chiến thuật và trải nghiệm game dành cho nhiều cấp độ người chơi.
-</p>
 </div>
-
-<div class="faq-item">
-<h3>Làm thế nào để bảo vệ tài khoản game?</h3>
-<p>
-Không chia sẻ mật khẩu hoặc mã xác thực, tránh truy cập đường
-link đáng ngờ và chỉ sử dụng các kênh hỗ trợ chính thức.
-</p>
-</div>
-</section>
 
 <div class="contact" id="contact">
 <div>
-<h2>🎧 BẠN CẦN HỖ TRỢ?</h2>
-<p>Liên hệ NEXGAMING để được giải đáp.</p>
+<h2>🎧 HỖ TRỢ KHÁCH HÀNG</h2>
+<p>Liên hệ NEXGAMING nếu bạn cần hỗ trợ.</p>
 </div>
+
 <a class="btn" href="https://m.me/61590917973018" target="_blank" rel="noopener">
 LIÊN HỆ NGAY →
 </a>
@@ -286,13 +284,9 @@ LIÊN HỆ NGAY →
 <footer>
 <strong>NEXGAMING</strong>
 <p>Thế giới game của bạn.</p>
-<p>
-<a href="index.html">Trang chủ</a> |
-<a href="san-pham.html">Sản phẩm</a> |
-<a href="thiet-ke.html">Thiết kế</a>
-</p>
+<p><a href="index.html">Trang chủ</a> | <a href="san-pham.html">Sản phẩm</a></p>
 <p>© 2026 NEXGAMING. All rights reserved.</p>
-<p>Free Fire là thương hiệu thuộc chủ sở hữu tương ứng. NEXGAMING là website nội dung độc lập, không đại diện cho nhà phát hành.</p>
+<p>Free Fire thuộc quyền sở hữu của nhà phát hành tương ứng. NEXGAMING là website độc lập.</p>
 </footer>
 
 </body>
