@@ -1,52 +1,58 @@
 
-```html
 <!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NEXGAMING - Khám phá Roblox, hướng dẫn, tin tức và tài nguyên dành cho game thủ.">
 <title>Roblox | NEXGAMING</title>
+<meta name="description" content="NEXGAMING - Khám phá Roblox, tài nguyên sáng tạo và nội dung gaming dành cho game thủ Việt Nam.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tranan010dn-wq.github.io/nexgaming/roblox.html">
+<meta name="theme-color" content="#030a1b">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#030a1b;color:#fff}
+body{font-family:Arial,sans-serif;background:#030a1b;color:white}
 a{text-decoration:none;color:inherit}
-header{background:#071329;border-bottom:1px solid #087bff;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+header{background:#071329;border-bottom:1px solid #087bff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
 .logo{font-size:27px;font-weight:900;font-style:italic;color:#08aaff}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{font-size:13px;font-weight:bold}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-size:14px;font-weight:bold}
 nav a:hover{color:#08aaff}
-.btn{display:inline-block;background:linear-gradient(90deg,#087bff,#00c8ff);padding:12px 22px;border-radius:25px;font-weight:bold}
-.hero{padding:75px 8%;min-height:340px;display:flex;align-items:center;background:linear-gradient(90deg,#02091df5,#02091d75),url('roblox.webp') center/cover;border-bottom:2px solid #087bff}
+.hero{padding:65px 7%;min-height:300px;display:flex;align-items:center;background:linear-gradient(90deg,#02091df5,#02091d75),url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600') center/cover}
 .hero small{color:#00caff;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:52px;color:#08aaff;margin:15px 0;text-shadow:0 0 20px #087bff}
-.hero p{max-width:550px;color:#d0dff2;line-height:1.7;margin-bottom:22px}
-section{padding:40px 6%}
-h2{font-size:24px;margin-bottom:12px}
-.sub{color:#a9bfdc;font-size:14px;line-height:1.6;margin-bottom:25px}
-.games{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#071831;border:1px solid #087bff;border-radius:14px;padding:23px;transition:.25s}
-.card:hover{transform:translateY(-5px);box-shadow:0 0 20px #087bff55}
-.icon{font-size:35px;margin-bottom:15px}
-.card h3{margin-bottom:10px;color:#08baff}
-.card p{font-size:14px;color:#b9cce4;line-height:1.6}
-.notice{margin-top:25px;padding:22px;border:1px solid #087bff;background:#071831;border-radius:12px;color:#c7d9ee;line-height:1.7}
-.contact{background:#071b3b;border-top:2px solid #087bff;padding:30px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.contact p{color:#b9cce4;margin-top:8px;font-size:14px}
-footer{text-align:center;padding:25px;color:#9fb4d0;font-size:13px}
+.hero h1{font-size:48px;color:#08aaff;font-style:italic;margin:15px 0}
+.hero p{color:#d0dff2;line-height:1.7;max-width:500px;font-size:15px}
+.btn{display:inline-block;background:linear-gradient(90deg,#087bff,#00c8ff);padding:12px 22px;border-radius:7px;font-weight:bold;margin-top:20px}
+.container{max-width:1200px;margin:auto;padding:35px 6%}
+.heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.heading h2{font-size:22px}
+.heading span{color:#08aaff;font-size:13px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{background:#091a35;border:1px solid #123c70;border-radius:10px;overflow:hidden;transition:.25s}
+.product:hover{transform:translateY(-4px);border-color:#08aaff;box-shadow:0 5px 20px #087bff33}
+.product-image{height:155px;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#0b2851,#061226);font-size:55px}
+.product-info{padding:18px}
+.product-info h3{font-size:17px;color:#08baff;margin-bottom:9px}
+.product-info p{font-size:13px;color:#afc3df;line-height:1.6}
+.status{display:inline-block;margin-top:13px;padding:7px 12px;background:#102c4d;color:#63caff;border-radius:5px;font-size:12px;font-weight:bold}
+.notice{margin-top:25px;padding:20px;border:1px solid #087bff;border-radius:10px;background:#071831;color:#b9cce4;line-height:1.7;font-size:14px}
+.contact{background:#071b3b;border-top:2px solid #087bff;padding:28px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.contact p{color:#b9cce4;font-size:14px;margin-top:8px}
+footer{text-align:center;padding:25px;color:#9fb4d0;font-size:13px;line-height:2}
 footer strong{font-size:24px;color:#08aaff}
-@media(max-width:750px){.games{grid-template-columns:1fr}.hero h1{font-size:40px}.hero{padding:50px 6%}}
+@media(max-width:750px){.products{grid-template-columns:1fr}.hero h1{font-size:38px}.hero{padding:50px 6%}header{justify-content:center}nav{justify-content:center;gap:15px}}
 </style>
 </head>
+
 <body>
 
 <header>
 <a href="index.html" class="logo">NEXGAMING</a>
 <nav>
 <a href="index.html">⌂ Trang chủ</a>
-<a href="#danh-muc">🎮 Danh mục</a>
-<a href="#san-pham">💎 Sản phẩm</a>
-<a href="#contact">✉ Hỗ trợ</a>
+<a href="#san-pham">Sản phẩm</a>
+<a href="#contact">Hỗ trợ</a>
 </nav>
 </header>
 
@@ -54,46 +60,66 @@ footer strong{font-size:24px;color:#08aaff}
 <div>
 <small>NEXGAMING GAME CENTER</small>
 <h1>ROBLOX</h1>
-<p>Khám phá thế giới Roblox đầy sáng tạo. Cập nhật trò chơi nổi bật, mẹo hữu ích và những nội dung thú vị dành cho cộng đồng game thủ.</p>
-<a href="#danh-muc" class="btn">KHÁM PHÁ NGAY →</a>
+<p>
+Khám phá thế giới Roblox tại NEXGAMING.
+Tổng hợp tài nguyên, hình ảnh và nội dung sáng tạo dành cho cộng đồng.
+</p>
+<a href="#san-pham" class="btn">KHÁM PHÁ NGAY →</a>
 </div>
 </div>
 
-<section id="danh-muc">
-<h2>🎮 KHÁM PHÁ ROBLOX</h2>
-<p class="sub">Những nội dung nổi bật dành cho người chơi Roblox.</p>
-<div class="games">
-<div class="card">
-<div class="icon">🌎</div>
+<div class="container" id="san-pham">
+
+<div class="heading">
+<h2>🎮 DANH MỤC ROBLOX</h2>
+<span>NEXGAMING COLLECTION</span>
+</div>
+
+<div class="products">
+
+<div class="product">
+<div class="product-image">🎮</div>
+<div class="product-info">
+<h3>Tài nguyên Roblox</h3>
+<p>Khám phá nội dung và tài nguyên dành cho cộng đồng Roblox.</p>
+<span class="status">ĐANG PHÁT TRIỂN</span>
+</div>
+</div>
+
+<div class="product">
+<div class="product-image">🌎</div>
+<div class="product-info">
 <h3>Game nổi bật</h3>
-<p>Khám phá những trải nghiệm và trò chơi thú vị trong Roblox.</p>
-</div>
-<div class="card">
-<div class="icon">🧱</div>
-<h3>Sáng tạo Roblox</h3>
-<p>Tìm hiểu cách xây dựng thế giới và trải nghiệm sáng tạo.</p>
-</div>
-<div class="card">
-<div class="icon">📚</div>
-<h3>Hướng dẫn</h3>
-<p>Mẹo chơi và kiến thức hữu ích dành cho người mới.</p>
+<p>Tìm hiểu những trải nghiệm và trò chơi thú vị trong Roblox.</p>
+<span class="status">ĐANG PHÁT TRIỂN</span>
 </div>
 </div>
-</section>
 
-<section id="san-pham">
-<h2>💎 KHU VỰC SẢN PHẨM</h2>
-<p class="sub">Danh mục tài nguyên và nội dung đang được phát triển.</p>
-<div class="notice">
-<strong>🚀 NEXGAMING ĐANG PHÁT TRIỂN</strong>
-<p>Các danh mục sản phẩm sẽ được cập nhật sau. Hãy theo dõi NEXGAMING để khám phá những nội dung mới.</p>
+<div class="product">
+<div class="product-image">🎨</div>
+<div class="product-info">
+<h3>Thiết kế Gaming</h3>
+<p>Avatar, hình nền và tài nguyên sáng tạo mang phong cách Roblox.</p>
+<span class="status">ĐANG PHÁT TRIỂN</span>
 </div>
-</section>
+</div>
+
+</div>
+
+<div class="notice">
+<strong>⚡ THÔNG BÁO NEXGAMING</strong>
+<p>
+NEXGAMING đang hoàn thiện hệ thống nội dung.
+Các danh mục mới sẽ được cập nhật trong thời gian tới.
+</p>
+</div>
+
+</div>
 
 <div class="contact" id="contact">
 <div>
-<h2>🎧 BẠN CẦN HỖ TRỢ?</h2>
-<p>Liên hệ NEXGAMING để được giải đáp.</p>
+<h2>🎧 HỖ TRỢ KHÁCH HÀNG</h2>
+<p>Liên hệ NEXGAMING nếu bạn cần hỗ trợ.</p>
 </div>
 <a class="btn" href="https://m.me/61590917973018" target="_blank" rel="noopener">LIÊN HỆ NGAY →</a>
 </div>
@@ -101,9 +127,10 @@ footer strong{font-size:24px;color:#08aaff}
 <footer>
 <strong>NEXGAMING</strong>
 <p>Thế giới game của bạn.</p>
+<p><a href="index.html">Trang chủ</a> | <a href="san-pham.html">Sản phẩm</a></p>
 <p>© 2026 NEXGAMING. All rights reserved.</p>
+<p>Roblox thuộc quyền sở hữu của chủ sở hữu tương ứng. NEXGAMING là website độc lập.</p>
 </footer>
 
 </body>
 </html>
-```
