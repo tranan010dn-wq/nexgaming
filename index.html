@@ -2,17 +2,14 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-```html
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>NEXGAMING - Thế giới game và tài nguyên Gaming</title>
-
-<meta name="description" content="NEXGAMING - Khám phá Free Fire, Liên Quân Mobile, Roblox và FC Online. Cập nhật hướng dẫn game, tin tức và tài nguyên gaming dành cho game thủ Việt Nam.">
-
+<title>NEXGAMING - Thế giới game của bạn</title>
+<meta name="description" content="NEXGAMING - Khám phá Free Fire, Liên Quân Mobile, Roblox và FC Online. Tài nguyên gaming và dịch vụ thiết kế dành cho game thủ Việt Nam.">
 <meta name="robots" content="index, follow">
-
 <link rel="canonical" href="https://tranan010dn-wq.github.io/nexgaming/">
+<meta name="theme-color" content="#030a1b">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="NEXGAMING - Thế giới game của bạn">
@@ -20,8 +17,6 @@
 <meta property="og:url" content="https://tranan010dn-wq.github.io/nexgaming/">
 <meta property="og:locale" content="vi_VN">
 
-<meta name="theme-color" content="#030a1b">
-```
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -32,27 +27,29 @@ header{min-height:76px;background:#071329;border-bottom:1px solid #087bff;displa
 .logo-mark{width:43px;height:40px;filter:drop-shadow(0 0 8px #008cff)}
 .logo span span{color:#08aaff}
 nav{display:flex;gap:23px;flex-wrap:wrap}
-nav a{font-size:13px;font-weight:bold}
+nav a{font-size:13px;font-weight:bold;transition:.2s}
 nav a:hover{color:#08baff}
-.btn{background:linear-gradient(90deg,#008cff,#00c8ff);padding:12px 22px;border-radius:30px;font-weight:bold;display:inline-block;box-shadow:0 0 18px #008cff55}
+.btn{background:linear-gradient(90deg,#008cff,#00c8ff);padding:12px 22px;border-radius:30px;font-weight:bold;display:inline-block;box-shadow:0 0 18px #008cff55;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 25px #008cff99}
 .hero{min-height:390px;padding:65px 9%;display:flex;align-items:center;background:linear-gradient(90deg,#02091df5,#02091d80),url('https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1800') center/cover;border-bottom:2px solid #008cff}
-.hero .tag{color:#00caff;font-weight:bold;letter-spacing:3px;font-size:13px}
+.tag{color:#00caff;font-weight:bold;letter-spacing:3px;font-size:13px}
 .hero h1{font-size:60px;font-style:italic;color:#08aaff;text-shadow:0 0 20px #008cff;margin:12px 0}
 .hero h2{font-size:25px;margin-bottom:12px}
 .hero p{max-width:510px;line-height:1.7;color:#d0dff2;margin-bottom:23px}
-section{padding:38px 6%}
+section{padding:42px 6%}
 .section-title{font-size:25px;margin-bottom:8px}
 .sub{color:#a9bfdc;margin-bottom:23px;font-size:14px;line-height:1.6}
 .games{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.game{background:#071831;border:1px solid #087bff;border-radius:15px;overflow:hidden;transition:.25s}
-.game:hover,.service:hover{transform:translateY(-5px);box-shadow:0 0 22px #008cff66}
-.game img{width:100%;height:155px;object-fit:cover;display:block}
-.game-info{padding:16px}
+.game{background:#071831;border:1px solid #174779;border-radius:15px;overflow:hidden;transition:.25s}
+.game:hover{transform:translateY(-5px);border-color:#08aaff;box-shadow:0 0 22px #008cff55}
+.game img{width:100%;height:165px;object-fit:cover;display:block}
+.game-info{padding:17px}
 .game-info h3{margin-bottom:8px}
 .game-info p{font-size:13px;color:#b9cce4;line-height:1.5}
-.game-info span{display:inline-block;color:#00baff;font-size:12px;margin-top:12px;font-weight:bold}
+.game-info span{display:inline-block;color:#00baff;font-size:12px;margin-top:13px;font-weight:bold}
 .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service{background:linear-gradient(135deg,#0a2042,#061027);border:1px solid #087bff;border-radius:15px;padding:23px;transition:.25s}
+.service{background:linear-gradient(135deg,#0a2042,#061027);border:1px solid #174779;border-radius:15px;padding:23px;transition:.25s}
+.service:hover{transform:translateY(-5px);border-color:#08aaff;box-shadow:0 0 22px #008cff55}
 .symbol{font-size:34px;margin-bottom:12px}
 .service h3{margin-bottom:9px}
 .service p{font-size:14px;color:#b9cce4;line-height:1.6}
@@ -60,7 +57,7 @@ section{padding:38px 6%}
 .feature-item{padding:20px;background:#071831;border:1px solid #174779;border-radius:13px}
 .feature-item h3{font-size:16px;margin-bottom:9px;color:#08baff}
 .feature-item p{font-size:13px;line-height:1.6;color:#b9cce4}
-.banner{padding:30px;background:linear-gradient(90deg,#061b42,#003b83);border:1px solid #00aaff;border-radius:14px;text-align:center}
+.banner{padding:35px;background:linear-gradient(110deg,#061b42,#003b83);border:1px solid #00aaff;border-radius:14px;text-align:center}
 .banner h2{font-size:29px;color:#08baff;font-style:italic}
 .banner p{margin-top:10px;color:#d6e9ff}
 .contact{background:#071b3b;border-top:2px solid #008cff;padding:30px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
@@ -87,6 +84,7 @@ header>.btn{padding:10px 14px;font-size:12px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -97,12 +95,14 @@ header>.btn{padding:10px 14px;font-size:12px}
 </svg>
 <span>NEX<span>GAMING</span></span>
 </a>
+
 <nav>
 <a href="index.html">⌂ Trang chủ</a>
 <a href="#games">🎮 Danh mục game</a>
 <a href="#services">💎 Dịch vụ</a>
 <a href="#contact">✉ Hỗ trợ</a>
 </nav>
+
 <a class="btn" href="#contact">LIÊN HỆ</a>
 </header>
 
@@ -111,14 +111,15 @@ header>.btn{padding:10px 14px;font-size:12px}
 <div class="tag">YOUR GAMING WORLD</div>
 <h1>NEXGAMING</h1>
 <h2>TRUNG TÂM GAMING CỦA BẠN</h2>
-<p>Khám phá thế giới gaming với bốn tựa game nổi bật, tài nguyên hữu ích và các dịch vụ dành cho cộng đồng game thủ Việt Nam.</p>
+<p>Khám phá thế giới gaming với những tựa game nổi bật, tài nguyên hữu ích và dịch vụ dành cho cộng đồng game thủ Việt Nam.</p>
 <a href="#games" class="btn">KHÁM PHÁ NGAY →</a>
 </div>
 </div>
 
 <section id="games">
 <h2 class="section-title">🎮 DANH MỤC GAME</h2>
-<p class="sub">Chọn tựa game yêu thích để khám phá nội dung tại NEXGAMING.</p>
+<p class="sub">Lựa chọn tựa game bạn yêu thích để khám phá.</p>
+
 <div class="games">
 
 <a class="game" href="freefire.html">
@@ -162,40 +163,49 @@ header>.btn{padding:10px 14px;font-size:12px}
 
 <section id="services">
 <h2 class="section-title">💎 DỊCH VỤ NEXGAMING</h2>
-<p class="sub">Hệ sinh thái gaming đang được phát triển.</p>
+<p class="sub">Khám phá các dịch vụ và sản phẩm gaming đang được phát triển.</p>
+
 <div class="services">
+
 <a class="service" href="thiet-ke.html">
 <div class="symbol">🎨</div>
 <h3>Thiết kế Gaming</h3>
 <p>Avatar, banner và hình ảnh dành cho game thủ.</p>
 </a>
+
 <a class="service" href="san-pham.html">
 <div class="symbol">📦</div>
 <h3>Sản phẩm số</h3>
 <p>Tài nguyên và sản phẩm kỹ thuật số.</p>
 </a>
+
 <a class="service" href="#contact">
 <div class="symbol">🎧</div>
 <h3>Trung tâm hỗ trợ</h3>
-<p>Thông tin và hỗ trợ khách hàng NEXGAMING.</p>
+<p>Thông tin và hỗ trợ từ NEXGAMING.</p>
 </a>
+
 </div>
 </section>
 
 <section>
 <div class="feature">
+
 <div class="feature-item">
 <h3>🎮 ĐA DẠNG GAME</h3>
 <p>Không gian khám phá dành cho nhiều cộng đồng game thủ.</p>
 </div>
+
 <div class="feature-item">
 <h3>🛡️ MINH BẠCH</h3>
 <p>Thông tin và chính sách dịch vụ rõ ràng.</p>
 </div>
+
 <div class="feature-item">
 <h3>⚡ PHÁT TRIỂN LIÊN TỤC</h3>
 <p>NEXGAMING không ngừng hoàn thiện hệ sinh thái gaming.</p>
 </div>
+
 </div>
 </section>
 
